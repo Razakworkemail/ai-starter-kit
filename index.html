@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Starter Kit · Razak Saleh</title>
+  <meta name="description" content="Tool-agnostic instruction files, prompts and skills for business analysis, Power BI, SQL, Excel and job applications, plus a guide to running local AI.">
+  <meta name="theme-color" content="#0f766e">
+  <meta property="og:title" content="AI Starter Kit">
+  <meta property="og:description" content="Instruction files, prompts and reusable skills you can use with any AI assistant, plus a local AI guide.">
+  <meta property="og:url" content="https://razakworkemail.github.io/ai-starter-kit/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='43' font-size='32' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3EAI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ask-theme");
+        if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#grid">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">AI</span><span>AI Starter Kit</span></a>
+      <nav class="topnav" aria-label="Site links">
+        <a href="https://github.com/Razakworkemail/ai-starter-kit" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://razakworkemail.github.io/">Portfolio</a>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-15a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1Zm0 17a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1ZM2 12a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1Zm17 0a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2h-2a1 1 0 0 1-1-1ZM4.2 4.2a1 1 0 0 1 1.4 0l1.5 1.5a1 1 0 0 1-1.5 1.5L4.2 5.6a1 1 0 0 1 0-1.4Zm12.7 12.7a1 1 0 0 1 1.4 0l1.5 1.5a1 1 0 0 1-1.4 1.4l-1.5-1.5a1 1 0 0 1 0-1.4Zm2.9-12.7a1 1 0 0 1 0 1.4l-1.5 1.5a1 1 0 1 1-1.4-1.5l1.5-1.5a1 1 0 0 1 1.4 0ZM7.1 16.9a1 1 0 0 1 0 1.4l-1.5 1.5a1 1 0 0 1-1.4-1.4l1.5-1.5a1 1 0 0 1 1.4 0Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Tool-agnostic · MIT licensed · by Razak Saleh</p>
+      <h1 id="heroTitle">AI Starter Kit</h1>
+      <p class="lede" id="heroDesc">Loading the kit…</p>
+      <p class="sub" id="heroTag"></p>
+      <ul class="stats" id="stats" aria-label="Kit contents"></ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/Razakworkemail/ai-starter-kit" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn" href="https://razakworkemail.github.io/">Portfolio</a>
+        <button class="btn" type="button" data-open="README.md">Read the README</button>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Filter and search">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Categories"></div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg>
+        <input id="search" type="search" placeholder="Search titles, files and content…" autocomplete="off" aria-label="Search the kit">
+        <button id="clearSearch" class="clear" type="button" aria-label="Clear search" hidden>×</button>
+      </div>
+      <p class="result-count" id="resultCount" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="grid" id="grid" aria-label="Kit files"></section>
+    <noscript><p class="empty">This page needs JavaScript to browse the kit. You can read every file on <a href="https://github.com/Razakworkemail/ai-starter-kit">GitHub</a>.</p></noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Maintained by <a href="https://github.com/Razakworkemail">Razak Saleh</a> · <a href="https://github.com/Razakworkemail/ai-starter-kit/blob/main/LICENSE">MIT licence</a> · <a href="https://razakworkemail.github.io/">Portfolio</a></p>
+    </div>
+  </footer>
+
+  <dialog id="viewer" class="viewer" aria-labelledby="viewerTitle">
+    <div class="viewer-head">
+      <div class="viewer-meta">
+        <span class="badge" id="viewerBadge"></span>
+        <code class="path" id="viewerPath"></code>
+      </div>
+      <h2 id="viewerTitle"></h2>
+      <div class="viewer-actions">
+        <button class="btn btn-primary" type="button" id="viewerCopy">Copy Markdown</button>
+        <a class="btn" id="viewerGh" href="#" target="_blank" rel="noopener">View on GitHub</a>
+        <button class="icon-btn close" type="button" id="viewerClose" aria-label="Close">×</button>
+      </div>
+    </div>
+    <article class="md" id="viewerBody"></article>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

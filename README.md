@@ -1,5 +1,7 @@
 # AI Starter Kit
 
+**Browse it online:** [razakworkemail.github.io/ai-starter-kit](https://razakworkemail.github.io/ai-starter-kit/)
+
 A public, tool-agnostic kit of **instruction files**, **prompts**, and **reusable skills** for business analysis, Power BI, SQL, Excel, job applications, and front-end practice — plus a practical guide to running a model on your own computer.
 
 You can use this with ChatGPT, Claude, Gemini, Grok, Cursor, a local model in LM Studio or Ollama, or any other assistant that accepts a system / project prompt. Nothing here is locked to one vendor.
